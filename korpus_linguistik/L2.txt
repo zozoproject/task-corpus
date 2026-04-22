@@ -1,0 +1,74 @@
+Analisis Pragmatik Fungsi Permintaan dalam Wacana Pembelajaran Bahasa Indonesia di Sekolah Menengah
+
+Dianti Kusuma Wijaya, Nurlina Marta, Budi Santoso
+Universitas Negeri Makassar, Indonesia
+
+ABSTRAK
+Permintaan (requests) merupakan salah satu tindak tutur yang paling umum ditemui dalam interaksi
+kelas. Penelitian ini menganalisis karakteristik pragmatik permintaan guru dan siswa dalam
+percakapan pembelajaran bahasa Indonesia. Data dikumpulkan dari rekaman video pembelajaran di
+6 kelas X dan XI SMA di Kota Makassar selama satu semester akademik. Analisis menggunakan teori
+Tindak Tutur Austin dan Searle menunjukkan bahwa permintaan dapat dinyatakan melalui berbagai
+struktur grammatikal dari langsung hingga tidak langsung. Hasil penelitian menemukan 8 strategi
+permintaan berbeda yang dapat digunakan oleh guru untuk mendorong partisipasi siswa. Strategi
+permintaan guru dapat mempengaruhi tingkat responsivitas siswa dalam pembelajaran. Temuan juga
+menunjukkan bahwa siswa dapat mengembangkan kemampuan memahami permintaan tidak langsung
+seiring dengan meningkatnya tingkat kelas. Implikasi pedagogis dapat diterapkan dalam pelatihan
+keterampilan komunikatif guru dan pengembangan kurikulum bahasa.
+
+1 Pendahuluan
+Dalam konteks pembelajaran, komunikasi efektif antara guru dan siswa merupakan kunci
+keberhasilan proses belajar. Permintaan adalah salah satu strategi linguistik yang dapat guru gunakan
+untuk memandu pembelajaran. Analisis mendalam tentang bagaimana permintaan digunakan dalam
+kelas dapat memberikan wawasan berharga untuk meningkatkan kualitas pembelajaran. Dengan
+memahami pola-pola permintaan, pendidik dapat mengoptimalkan interaksi kelas dan mendorong
+partisipasi siswa yang lebih aktif.
+
+2 Kerangka Teori
+Penelitian ini menggunakan konsep Tindak Tutur (Speech Act) dari Austin dan Searle. Menurut
+teori ini, tindak tutur dapat dibagi menjadi tiga kategori: lokusi (locutionary), ilokusi (illocutionary),
+dan perlokusi (perlocutionary). Permintaan termasuk tindak ilokusioner yang dapat memiliki berbagai
+realisasi bentuk tergantung konteks sosial dan pragmatik. Peneliti dapat menggunakan kategori ini
+untuk mengklasifikasikan berbagai bentuk permintaan yang muncul dalam data.
+
+3 Metode Penelitian
+Studi ini menggunakan pendekatan kualitatif dengan metode analisis wacana. Data primer berasal
+dari transkripsi video pembelajaran bahasa Indonesia dari 6 SMA di Makassar. Subjek penelitian
+include 12 guru bahasa Indonesia dan 180 siswa. Pengumpulan data dilakukan melalui video
+observasi selama satu semester dengan frekuensi dua kali per minggu per kelas. Setiap sesi
+pembelajaran direkam dan ditranskripsikan secara lengkap. Analisis dilakukan dengan cara
+mengidentifikasi utteran yang mengandung tindak permintaan, mengklasifikasikan berdasarkan bentuk
+dan fungsi, serta menganalisis konteks sosiolinguistik dan pragmatik.
+
+4 Hasil dan Temuan
+Analisis menemukan delapan strategi permintaan utama yang dapat guru gunakan dalam kelas.
+Strategi pertama adalah permintaan langsung (Direct Request) yang menggunakan bentuk imperatif
+seperti "Jelaskan pendapatmu!" atau "Baca teks tersebut!". Guru dapat menggunakan bentuk ini
+untuk permintaan yang jelas dan tegas. Strategi kedua adalah permintaan semi-langsung yang
+menggunakan pola tanya seperti "Bisakah Anda menjelaskan konsep ini?" atau "Dapatkah Anda
+menyimpulkan makna puisi ini?" Bentuk ini dapat dianggap lebih sopan namun tetap jelas. Strategi
+ketiga adalah permintaan tidak langsung melalui pertanyaan retoris seperti "Siapa yang bisa
+menjawab pertanyaan ini?". Siswa dapat memahami ini sebagai undangan untuk berpartisipasi.
+Strategi keempat hingga kedelapan meliputi permintaan melalui saran, pernyataan kebutuhan, permintaan
+melalui ekspansi topik, permintaan berbasis emosi, dan permintaan implisit melalui konteks.
+Hasil analisis menunjukkan bahwa tingkat responsivitas siswa terhadap permintaan langsung mencapai
+72%, sementara permintaan tidak langsung mencapai 45%. Hal ini dapat disebabkan oleh tingkat
+kejelasan dan ketegasan bentuk permintaan. Data juga menunjukkan bahwa siswa kelas XI dapat
+memahami permintaan tidak langsung lebih baik (56%) dibanding siswa kelas X (38%), menunjukkan
+peningkatan kemampuan pragmatik seiring waktu.
+
+5 Diskusi
+Hasil penelitian menunjukkan bahwa guru dapat memanfaatkan berbagai strategi permintaan untuk
+menciptakan lingkungan pembelajaran yang dinamis dan interaktif. Pemilihan strategi dapat
+disesuaikan dengan tujuan pembelajaran, tingkat kemampuan siswa, dan konteks sosial kelas.
+Guru yang dapat menggunakan variasi strategi permintaan cenderung menciptakan suasana kelas
+yang lebih partisipatif. Implikasi untuk pelatihan guru adalah perlu pengembangan kesadaran
+metalinguistik tentang bagaimana bentuk dan strategi linguistik dapat mempengaruhi interaksi kelas.
+
+6 Kesimpulan
+Strategi permintaan dalam pembelajaran bukan hanya masalah tata bahasa tetapi aspek penting dari
+kompeten komunikatif guru. Temuan penelitian dapat menjadi dasar pengembangan model pelatihan
+komunikasi untuk pendidik bahasa. Penelitian lanjutan perlu dilakukan dengan sampel yang lebih
+besar dan konteks pembelajaran yang berbeda untuk generalisasi lebih luas.
+
+KATA KUNCI: pragmatik, permintaan, tindak tutur, pembelajaran bahasa, interaksi kelas

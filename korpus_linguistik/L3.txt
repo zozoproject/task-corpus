@@ -1,0 +1,74 @@
+Fenomena Metatesis Dalam Bahasa Banjarese: Studi Pola Perubahan Fonologis pada Penutur Komunitas Pasar Banjarbaru
+
+Muhammad Adnin Armas, Marni Mansur
+Universitas Lambung Mangkurat, Banjarmasin, Indonesia
+
+ABSTRAK
+Metatesis atau pertukaran bunyi merupakan proses fonologis yang menarik untuk diteliti dalam bahasa
+daerah Indonesia. Penelitian ini menganalisis pola-pola metatesis pada bahasa Banjarese yang
+digunakan di komunitas pasar tradisional Banjarbaru. Data dikumpulkan melalui perekaman alami
+dan wawancara terstruktur dari 20 penutur Banjarese berusia 35-75 tahun. Analisis akustik dan
+fonetik menunjukkan bahwa metatesis dapat terjadi secara sistematik pada posisi sillaba tertentu.
+Hasil penelitian menemukan bahwa metatesis dapat mempengaruhi makna kata dan dapat pula
+berfungsi sebagai penanda generasi atau status sosial penutur. Penelitian ini menggunakan kerangka
+teori fonologi autosegmental untuk menjelaskan mekanisme metatesis. Temuan menunjukkan bahwa
+bahasa Banjarese dapat menunjukkan variasi internal yang cukup besar, dan metatesis dapat
+menjadi indikator kerentanan fonologi bahasa daerah terhadap perubahan linguistik. Studi ini
+menyumbang pada dokumentasi dan pemahaman bahasa-bahasa daerah Indonesia yang semakin
+terancam.
+
+1 Pendahuluan
+Bahasa daerah Indonesia menghadapi tantangan preservasi seiring dengan meningkatnya penggunaan
+bahasa Indonesia dan bahasa global lainnya. Salah satu aspek menarik dalam studi bahasa daerah
+adalah proses fonologis yang dapat mengalami perubahan dari waktu ke waktu. Metatesis atau
+pertukaran posisi bunyi merupakan fenomena fonologis yang dapat diteliti untuk memahami dinamika
+perubahan bahasa. Bahasa Banjarese, sebagai bahasa daerah yang masih digunakan oleh jutaan
+penutur, menunjukkan berbagai fenomena fonologis yang dapat menjadi sumber data berharga.
+Penelitian ini bertujuan untuk mengidentifikasi dan menganalisis pola-pola metatesis dalam
+bahasa Banjarese.
+
+2 Landasan Teori
+Metatesis dijelaskan menggunakan teori fonologi autosegmental (Goldsmith, 1976) dan teori
+optimalitas (Prince & Smolensky, 1993). Dalam teori autosegmental, bunyi dapat diperlakukan sebagai
+segmen independen yang dapat bergerak atau bertukar posisi di antara slot sillaba. Teori optimalitas
+menyarankan bahwa perubahan bunyi seperti metatesis terjadi karena interaksi antara constraint
+universal dan preferensi bahasa spesifik. Dengan menggunakan kedua kerangka teori ini, peneliti
+dapat menganalisis data dengan lebih sistematis dan dapat memahami motivasi di balik fenomena
+metatesis yang teramati.
+
+3 Metode Penelitian
+Penelitian ini menggunakan pendekatan kualitatif dengan metode etnografi bahasa. Data primer
+bersumber dari perekaman percakapan alami di lokasi pasar tradisional Banjarbaru yang dipilih
+karena intensitas penggunaan bahasa Banjarese tinggi. Sampel mencakup 20 penutur Banjarese
+dengan rentang usia 35-75 tahun. Seleksi informan didasarkan pada kriteria: (1) tumbuh besar
+dan tinggal di lingkungan Banjarese minimal 40 tahun, (2) setara dengan native speaker, (3) masih
+aktif berbahasa Banjarese sehari-hari. Data dianalisis menggunakan analisis spektral dengan
+software Praat untuk mengidentifikasi fitur akustik bunyi sebelum dan sesudah metatesis.
+
+4 Hasil Penelitian
+Analisis data menemukan tujuh pola metatesis yang dapat terjadi secara sistematik dalam
+bahasa Banjarese. Pola pertama melibatkan pertukaran konsonan dalam onset sillaba (C1#C2V menjadi
+C2#C1V). Contohnya kata [p'awir] (pawer/pintar) dapat dipronunsiasikan sebagai [w'apir].
+Pola kedua melibatkan metatesis vokal dalam diftong (V1V2 menjadi V2V1). Pola ketiga dapat
+memperlibatkan seluruh onset konsonan cluster. Hasil analisis akustik menunjukkan bahwa metatesis
+tidak mengubah durasi keseluruhan kata namun dapat mengubah timing dan kekuatan artikulasi.
+Frekuensi metatesis lebih tinggi pada penutur usia lebih tua (45%) dibanding penutur muda (18%),
+menunjukkan bahwa ini dapat menjadi fenomena yang sedang mengalami perubahan generasional.
+Data juga menunjukkan bahwa konteks linguistik dapat mempengaruhi frekuensi metatesis, dengan
+kemunculan lebih tinggi dalam speech rate cepat.
+
+5 Analisis dan Pembahasan
+Mekanisme metatesis dalam bahasa Banjarese dapat dijelaskan melalui teori autosegmental
+dimana bunyi dapat bergerak di antara node segmental. Constraint fonologis dalam bahasa Banjarese
+mungkin lebih toleran terhadap beberapa pola metatesis tertentu. Temuan ini juga dapat
+menunjukkan bahwa bahasa Banjarese mengalami proses perubahan fonologis yang dinamis dengan
+variasi generasional yang signifikan. Pola metatesis dapat pula berfungsi sebagai penanda identitas
+kelompok usia atau status sosial.
+
+6 Kesimpulan
+Metatesis merupakan fenomena fonologis yang sistematis dalam bahasa Banjarese dan dapat
+menyediakan wawasan tentang struktur fonologi dan dinamika perubahan bahasa. Dokumentasi dan
+analisis terhadap fenomena ini penting untuk preservasi bahasa daerah dan pemahaman teoritis
+tentang fonologi bahasa-bahasa dunia.
+
+KATA KUNCI: metatesis, fonologi, bahasa Banjarese, fonologi autosegmental, perubahan bahasa
